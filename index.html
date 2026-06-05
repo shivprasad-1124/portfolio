@@ -3,169 +3,48 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio</title>
+  <title>Nova Launch Page</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#home">Shivprasad Biradar</a>
-      <button class="nav-toggle" aria-label="Open navigation menu" id="navToggle">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-      <nav class="site-nav" id="siteNav">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-        <a href="resume.pdf" class="resume-link" download>Resume</a>
-      </nav>
+  <header class="page-header">
+    <div class="container header-row">
+      <a class="back-link" href="../index.html">← Back to portfolio</a>
     </div>
   </header>
 
   <main>
-    <section class="hero" id="home">
-      <div class="container hero-content">
-        <p class="eyebrow">Hello, I’m Shivprasad Biradar</p>
-        <h1>Creative developer building modern digital experiences.</h1>
-        <p>
-          I design and build responsive websites and web apps that help individuals and teams present 
-          their work clearly, professionally, and with personality.
-        </p>
-        <div class="hero-actions">
-          <a class="button primary" href="#projects">View Projects</a>
-          <a class="button secondary" href="#contact">Get in Touch</a>
-          <a class="button secondary resume-button" href="resume.pdf" download>Download Resume</a>
-        </div>
-        <div class="social-links hero-social">
-          <a href="https://www.linkedin.com/in/shivprasad-biradar-08b518252/" aria-label="LinkedIn">LinkedIn</a>
-          <a href="https://github.com/shivprasad-1124" aria-label="GitHub">GitHub</a>
-          <a href="https://x.com/Shivprasad36837" aria-label="Twitter">Twitter</a>
-        </div>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Nova Launch</p>
+        <h1>Landing page built for product launches.</h1>
+        <p>Fast, responsive design with crisp sections that guide visitors to the main call to action.</p>
+        <a class="button primary" href="#features">View features</a>
+      </div>
+      <div class="hero-panel">
+        <div class="feature-pill">Responsive</div>
+        <div class="feature-pill">Conversion-focused</div>
+        <div class="feature-pill">Accessible</div>
       </div>
     </section>
 
-    <section class="section" id="about">
-      <div class="container section-grid">
-        <div>
-          <h2>About Me</h2>
-          <p>
-            I’m a passionate creator who loves solving problems with clean design and thoughtful code.
-            My work spans responsive UI, animation, and polished interfaces that feel intuitive on any device.
-          </p>
-          <p>
-            Currently exploring new opportunities to collaborate on projects that combine creativity with 
-            real-world impact.
-          </p>
-        </div>
-        <div class="card highlight-card">
-          <h3>Quick facts</h3>
-          <ul>
-            <li>Responsive web design</li>
-            <li>Frontend development</li>
-            <li>Performance-focused experiences</li>
-            <li>Clean, accessible interfaces</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="projects">
-      <div class="container">
-        <h2>Featured Projects</h2>
-        <div class="project-grid">
-          <article class="project-card">
-            <div class="project-card-head">
-              <h3>Nova Launch Page</h3>
-              <span class="project-badge">Live</span>
-            </div>
-            <p>A modern landing page with animated interactions and responsive typography.</p>
-            <div class="project-tags">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>Animation</span>
-            </div>
-            <a href="project-one/index.html" class="project-link">View case</a>
-          </article>
-          <article class="project-card">
-            <div class="project-card-head">
-              <h3>Pulse Analytics Dashboard</h3>
-              <span class="project-badge">Dashboard</span>
-            </div>
-            <p>An interactive dashboard for tracking progress and visualizing results in real time.</p>
-            <div class="project-tags">
-              <span>JavaScript</span>
-              <span>API</span>
-              <span>UX</span>
-            </div>
-            <a href="project-two/index.html" class="project-link">View case</a>
-          </article>
-          <article class="project-card">
-            <div class="project-card-head">
-              <h3>Showcase Portfolio Site</h3>
-              <span class="project-badge">Portfolio</span>
-            </div>
-            <p>A showcase website combining smooth interactions with a polished content experience.</p>
-            <div class="project-tags">
-              <span>Responsive</span>
-              <span>Design</span>
-              <span>Accessibility</span>
-            </div>
-            <a href="project-three/index.html" class="project-link">View case</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="skills">
-      <div class="container">
-        <h2>Skills</h2>
-        <div class="skill-list">
-          <span>HTML</span>
-          <span>CSS</span>
-          <span>JavaScript</span>
-          <span>React</span>
-          <span>Accessibility</span>
-          <span>Version Control</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section contact-section" id="contact">
-      <div class="container contact-card">
-        <div>
-          <h2>Contact</h2>
-          <p>
-            Ready to build something together? Reach out for collaborations, freelance work, or a quick chat.
-          </p>
-          <div class="contact-actions">
-            <a class="button primary" href="mailto:shivprasadbiradar777@gmail.com">shivprasadbiradar777@gmail.com</a>
-            <a class="button secondary resume-button" href="resume.pdf" download>Download Resume</a>
-          </div>
-        </div>
-        <div class="social-links contact-social">
-          <a href="https://github.com/shivprasad-1124" aria-label="GitHub">GitHub</a>
-          <a href="https://www.linkedin.com/in/shivprasad-biradar-08b518252/" aria-label="LinkedIn">LinkedIn</a>
-          <a href="https://x.com/Shivprasad36837" aria-label="Twitter">Twitter</a>
-        </div>
-      </div>
+    <section class="features" id="features">
+      <article>
+        <h2>Focus on the headline</h2>
+        <p>The hero section keeps the message clear, with a bold headline and short supporting copy.</p>
+      </article>
+      <article>
+        <h2>Highlight the product</h2>
+        <p>Feature cards and a clean grid make it easy to scan benefits and user outcomes.</p>
+      </article>
+      <article>
+        <h2>Convert visitors</h2>
+        <p>A strong CTA and focused layout improve clarity on mobile and desktop alike.</p>
+      </article>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© 2026 Shivprasad Biradar. Built with HTML, CSS, and JavaScript.</p>
-      <div class="social-links footer-social">
-        <a href="https://github.com/shivprasad-1124" aria-label="GitHub">GitHub</a>
-        <a href="https://www.linkedin.com/in/shivprasad-biradar-08b518252/" aria-label="LinkedIn">LinkedIn</a>
-        <a href="https://x.com/Shivprasad36837" aria-label="Twitter">Twitter</a>
-      </div>
-    </div>
-  </footer>
-
+  <footer class="page-footer">Built with HTML and CSS.</footer>
   <script src="script.js"></script>
 </body>
 </html>

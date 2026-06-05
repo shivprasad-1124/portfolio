@@ -1,19 +1,9 @@
-const navToggle = document.getElementById('navToggle');
-const siteNav = document.getElementById('siteNav');
-const navLinks = siteNav.querySelectorAll('a');
-
-navToggle.addEventListener('click', () => {
-  siteNav.classList.toggle('show');
-});
-
-navLinks.forEach((link) => {
-  link.addEventListener('click', () => {
-    siteNav.classList.remove('show');
+const buttons = document.querySelectorAll('.button');
+buttons.forEach((button) => {
+  button.addEventListener('mouseenter', () => {
+    button.style.transform = 'translateY(-2px)';
   });
-});
-
-window.addEventListener('resize', () => {
-  if (window.innerWidth > 760) {
-    siteNav.classList.remove('show');
-  }
+  button.addEventListener('mouseleave', () => {
+    button.style.transform = 'none';
+  });
 });
